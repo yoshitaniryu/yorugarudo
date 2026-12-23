@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>灯あつめ｜ヨルガルド物語</title>
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+  <header>
+    <div class="inner">
+      <a class="logo" href="index.html">ヨルガルド物語</a>
+      <nav>
+        <a href="world.html">世界</a>
+        <a href="characters.html">登場人物</a>
+        <a href="monsters.html">魔物図鑑</a>
+        <a href="system.html">遊び方</a>
+        <a href="adventure.html" aria-current="page">灯あつめ</a>
+        <a href="battle.html">ミニバトル</a>
+        <a href="spec.html">商品情報</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="title"><div class="inner"><h1>灯あつめ</h1><p>ヨシを動かして、夜の森に散らばった7つの灯のかけらを集めましょう。</p></div></div>
+  <main>
+    <section>
+      <div class="inner">
+        <div class="adventure">
+          <p class="status"><span>灯 <span id="count">0</span> / 7</span><span>体力 <span id="life">3</span> / 3</span></p>
+          <canvas id="field" width="720" height="480" role="img" aria-label="夜の森をヨシが歩くゲーム画面"></canvas>
+          <p id="story" role="status">「はじめる」を押すと、冒険が始まります。</p>
+          <button class="button" id="start" type="button">はじめる</button>
+          <div class="pad">
+            <button type="button" data-key="up" aria-label="上">▲</button>
+            <button type="button" data-key="left" aria-label="左">◀</button>
+            <button type="button" data-key="right" aria-label="右">▶</button>
+            <button type="button" data-key="down" aria-label="下">▼</button>
+            <button type="button" id="sword">剣</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="pale">
+      <div class="inner">
+        <h2>遊び方</h2>
+        <table>
+          <tbody>
+            <tr><th>動く</th><td>パソコンは矢印キー、スマホは画面の矢印ボタン</td></tr>
+            <tr><th>剣をふる</th><td>パソコンはスペースキー、スマホは「剣」ボタン。近くの魔物をしばらく追い払えます。</td></tr>
+            <tr><th>ランタン</th><td>時間がたつと明かりが狭くなり、灯を拾うと広がります。</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="adventure.js"></script>
+
+  <footer>
+    <div class="inner">
+      <a href="index.html">トップ</a>
+      <a href="world.html">世界</a>
+      <a href="characters.html">登場人物</a>
+      <a href="monsters.html">魔物図鑑</a>
+      <a href="system.html">遊び方</a>
+      <a href="adventure.html">灯あつめ</a>
+      <a href="battle.html">ミニバトル</a>
+      <a href="spec.html">商品情報</a>
+      <p>「ヨルガルド物語」は架空のゲームです。ホームページ制作の練習用サイトのため、実際の販売は行っていません。</p>
+    </div>
+  </footer>
+</body>
+</html>
