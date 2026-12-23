@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ミニバトル｜ヨルガルド物語</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="inner">
+      <a class="logo" href="index.html">ヨルガルド物語</a>
+      <nav>
+        <a href="world.html">世界</a>
+        <a href="characters.html">仲間と魔物</a>
+        <a href="battle.html" aria-current="page">ミニバトル</a>
+        <a href="spec.html">商品情報</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="title"><div class="inner"><h1>ミニバトル</h1><p>アルクになって、村に迫る3体の魔物をしりぞけましょう。</p></div></div>
+  <main>
+    <section>
+      <div class="inner">
+        <div class="battle">
+          <h2 id="enemy-name"></h2>
+          <img id="enemy-image" src="img/take.svg" alt="">
+          <progress id="enemy-hp" aria-label="魔物のHP"></progress>
+          <p class="window" id="message" role="status"></p>
+          <div class="window">
+            <p class="status"><span>アルク</span><span>HP <span id="hp"></span> / 60</span><span>MP <span id="mp"></span> / 20</span></p>
+            <progress id="hero-hp" max="60" aria-label="アルクのHP"></progress>
+          </div>
+          <div class="commands" id="commands">
+            <button class="button" id="attack" type="button">こうげき</button>
+            <button class="button" id="magic" type="button">魔法</button>
+            <button class="button" id="guard" type="button">防御</button>
+            <button class="button" id="herb" type="button">薬草 残り<span id="herbs"></span></button>
+          </div>
+          <p><button class="button" id="next" type="button" hidden></button></p>
+        </div>
+      </div>
+    </section>
+    <section class="pale">
+      <div class="inner">
+        <h2>コマンドの効果</h2>
+        <table>
+          <tbody>
+            <tr><th>こうげき</th><td>剣で攻撃します。MPは使いません。</td></tr>
+            <tr><th>魔法</th><td>MPを5使い、こうげきの約2倍のダメージを与えます。</td></tr>
+            <tr><th>防御</th><td>受けるダメージを半分に減らし、MPを3回復します。</td></tr>
+            <tr><th>薬草</th><td>HPを30回復します。3つまで使えます。</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="battle.js"></script>
+
+  <footer>
+    <div class="inner">
+      <a href="index.html">トップ</a>
+      <a href="world.html">世界</a>
+      <a href="characters.html">仲間と魔物</a>
+      <a href="battle.html">ミニバトル</a>
+      <a href="spec.html">商品情報</a>
+      <p>「ヨルガルド物語」は架空のゲームです。ホームページ制作の練習用サイトのため、実際の販売は行っていません。</p>
+    </div>
+  </footer>
+</body>
+</html>
