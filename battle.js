@@ -53,7 +53,7 @@ function command(type) {
   // 勇者の番
   if (type === "attack") {
     damage = random(8, 12);
-    lines.push("アルクのこうげき！ " + damage + "のダメージ！");
+    lines.push("ヨシのこうげき！ " + damage + "のダメージ！");
   } else if (type === "magic") {
     hero.mp -= 5;
     damage = random(18, 24);
@@ -61,7 +61,7 @@ function command(type) {
   } else if (type === "guard") {
     guard = true;
     hero.mp = Math.min(MAX_MP, hero.mp + 3);
-    lines.push("アルクは身を守り、MPを少し回復した。");
+    lines.push("ヨシは身を守り、MPを少し回復した。");
   } else {
     hero.herbs--;
     hero.hp = Math.min(MAX_HP, hero.hp + 30);
@@ -91,10 +91,10 @@ function command(type) {
     let hurt = random(...enemy.attack);
     if (guard) hurt = Math.ceil(hurt / 2);
     hero.hp = Math.max(0, hero.hp - hurt);
-    lines.push(enemy.name + "のこうげき！ アルクは" + hurt + "のダメージを受けた。");
+    lines.push(enemy.name + "のこうげき！ ヨシは" + hurt + "のダメージを受けた。");
     if (hero.hp === 0) {
       state = "lose";
-      lines.push("アルクは力つきてしまった……");
+      lines.push("ヨシは力つきてしまった……");
     }
   }
   $("message").textContent = lines.join("\n");

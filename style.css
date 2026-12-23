@@ -113,7 +113,10 @@ nav a:hover, nav a[aria-current] { border-color: var(--coral); }
 progress { display: block; width: 100%; height: 14px; accent-color: var(--coral); }
 .window { margin-top: 16px; padding: 14px 18px; border: 2px solid var(--coral); border-radius: 8px; background: #0b1426; }
 #message { min-height: 5.4em; margin-bottom: 0; white-space: pre-line; }
+.face { float: left; width: 64px; height: 64px; margin-right: 14px; border-radius: 50%; object-fit: cover; object-position: 50% 25%; }
+.window::after { content: ""; display: block; clear: both; }
 .status { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 0 0 6px; font-weight: bold; }
+#hero-hp { clear: both; }
 .commands { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 16px; }
 .commands .button { padding: 12px 8px; border-radius: 8px; }
 
