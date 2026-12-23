@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>仲間と魔物｜ヨルガルド物語</title>
+  <title>登場人物｜ヨルガルド物語</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,33 +12,174 @@
       <a class="logo" href="index.html">ヨルガルド物語</a>
       <nav>
         <a href="world.html">世界</a>
-        <a href="characters.html" aria-current="page">仲間と魔物</a>
+        <a href="characters.html" aria-current="page">登場人物</a>
+        <a href="monsters.html">魔物図鑑</a>
+        <a href="system.html">遊び方</a>
         <a href="battle.html">ミニバトル</a>
         <a href="spec.html">商品情報</a>
       </nav>
     </div>
   </header>
 
-  <div class="title"><div class="inner"><h1>仲間と魔物</h1><p>ともに歩む者と、行く手をはばむ者。</p></div></div>
+  <div class="title"><div class="inner"><h1>登場人物</h1><p>朝を求める者と、夜を守る者。</p></div></div>
   <main>
     <section>
       <div class="inner">
-        <h2>仲間</h2>
-        <div class="three">
-          <div><img src="img/aruku.svg" alt="額当てをつけ、赤いマントを着たアルク"><h3>アルク</h3><p class="role">勇者</p><p>ホルン村の羊飼い。剣は習い始めたばかりですが、困っている人を放っておけません。剣と灯の魔法を使います。</p></div>
-          <div><img src="img/mire.svg" alt="緑のとんがり帽子をかぶったミレ"><h3>ミレ</h3><p class="role">魔法使い</p><p>暗闇が怖くて火の魔法を極めた努力家。強力な魔法で、敵をまとめて攻撃します。</p></div>
-          <div><img src="img/gorudo.svg" alt="角のついたかぶとをかぶったゴルド"><h3>ゴルド</h3><p class="role">戦士</p><p>灯を守れなかったことを悔やみ続ける元騎士。大きな体で仲間をかばい、重い一撃を放ちます。</p></div>
-        </div>
+        <h2>旅の仲間</h2>
+        <article class="person">
+          <img src="img/aruku.svg" alt="額当てをつけ、赤いマントを着たアルク">
+          <div>
+            <h3>アルク</h3>
+            <p class="role">ランタンの勇者</p>
+            <p class="line">「思い出せないなら、これから覚えればいい。」</p>
+            <p>ホルン村の羊飼い。塔が落ちた夜、最後の火種が残るランタンを拾いました。明るく前向きですが、幼いころに別れた両親の顔を、どうしても思い出せません。</p>
+            <dl>
+              <div><dt>年齢</dt><dd>17歳</dd></div>
+              <div><dt>武器</dt><dd>片手剣とランタン</dd></div>
+              <div><dt>得意</dt><dd>羊の毛刈り、星を読むこと</dd></div>
+              <div><dt>苦手</dt><dd>じっと待つこと</dd></div>
+            </dl>
+          </div>
+        </article>
+        <article class="person">
+          <img src="img/mire.svg" alt="緑のとんがり帽子をかぶったミレ">
+          <div>
+            <h3>ミレ</h3>
+            <p class="role">火の魔法使い</p>
+            <p class="line">「怖いから、誰よりも明るい火を覚えたの。」</p>
+            <p>囁きの森の魔法学校を最年少で卒業した努力家。暗闇をひどく怖がりますが、その理由は本人にもわかりません。森の灯が何を燃やしていたのかを知り、旅の意味に迷い始めます。</p>
+            <dl>
+              <div><dt>年齢</dt><dd>16歳</dd></div>
+              <div><dt>武器</dt><dd>火石の杖</dd></div>
+              <div><dt>得意</dt><dd>火の魔法、焼きりんご</dd></div>
+              <div><dt>苦手</dt><dd>暗い部屋、早起き</dd></div>
+            </dl>
+          </div>
+        </article>
+        <article class="person">
+          <img src="img/gorudo.svg" alt="角のついたかぶとをかぶったゴルド">
+          <div>
+            <h3>ゴルド</h3>
+            <p class="role">元近衛騎士</p>
+            <p class="line">「あの男を止めるのは、友だった俺の役目だ。」</p>
+            <p>かつて塔を守った騎士団の隊長。夜の王とは、若いころに杯を交わした親友でした。灯が奪われた夜に何を見たのか、仲間に話せずにいます。</p>
+            <dl>
+              <div><dt>年齢</dt><dd>48歳</dd></div>
+              <div><dt>武器</dt><dd>大斧</dd></div>
+              <div><dt>得意</dt><dd>仲間をかばうこと、野営の料理</dd></div>
+              <div><dt>苦手</dt><dd>隠しごと</dd></div>
+            </dl>
+          </div>
+        </article>
+        <article class="person">
+          <img src="img/noera.svg" alt="青緑の飾り布を巻いたノエラ">
+          <div>
+            <h3>ノエラ</h3>
+            <p class="role">砂の都の薬師</p>
+            <p class="line">「忘れることは病気じゃない。でも、奪われるのは違う。」</p>
+            <p>大切な記憶が抜け落ちる「忘れ病」を治すため、薬草を求めて旅をしています。都に残した妹は、もうノエラの名前を覚えていません。灯と病のつながりに、最初に気づく人物です。</p>
+            <dl>
+              <div><dt>年齢</dt><dd>24歳</dd></div>
+              <div><dt>武器</dt><dd>薬びんと短い杖</dd></div>
+              <div><dt>得意</dt><dd>回復の薬、毒の見分け</dd></div>
+              <div><dt>苦手</dt><dd>寒さ</dd></div>
+            </dl>
+          </div>
+        </article>
+        <article class="person">
+          <img src="img/fin.svg" alt="赤い布を首に巻いたフィン">
+          <div>
+            <h3>フィン</h3>
+            <p class="role">忘れ物専門の盗賊</p>
+            <p class="line">「持ち主が忘れたなら、もう誰の物でもないだろ？」</p>
+            <p>鉄の街の路地裏で育った盗賊。持ち主に忘れられた品だけを盗み、いつか思い出したときのために、すべて帳面に書き残しています。口は悪くても、約束は破りません。</p>
+            <dl>
+              <div><dt>年齢</dt><dd>19歳</dd></div>
+              <div><dt>武器</dt><dd>二本の短剣</dd></div>
+              <div><dt>得意</dt><dd>鍵開け、うそを見抜くこと</dd></div>
+              <div><dt>苦手</dt><dd>礼を言われること</dd></div>
+            </dl>
+          </div>
+        </article>
+        <article class="person">
+          <img src="img/toto.svg" alt="胸に火をともした小さな竜のトト">
+          <div>
+            <h3>トト</h3>
+            <p class="role">灯を食べる小竜</p>
+            <p class="line">「きゅう！」</p>
+            <p>霜の峰の卵からかえった、小さな竜。灯の火を食べて育ち、食べた火に残る記憶を夢に見ます。寝言が、ときどき知らない誰かの声に変わります。</p>
+            <dl>
+              <div><dt>年齢</dt><dd>生まれて30日</dd></div>
+              <div><dt>武器</dt><dd>小さな炎</dd></div>
+              <div><dt>得意</dt><dd>暗い場所での道案内</dd></div>
+              <div><dt>苦手</dt><dd>くしゃみを止めること</dd></div>
+            </dl>
+          </div>
+        </article>
       </div>
     </section>
-    <section class="dark monsters">
+    <section class="dark">
       <div class="inner">
-        <h2>魔物</h2>
-        <div class="three">
-          <div><img src="img/take.svg" alt="紫のかさを持つキノコの魔物"><h3>ヤミタケ</h3><p>日の当たらなくなった森で増えたキノコ。胞子を飛ばして旅人を困らせます。</p></div>
-          <div><img src="img/tsubo.svg" alt="つぼに入ったネズミの魔物"><h3>ツボネズミ</h3><p>気に入ったつぼに住みつき、そのまま歩き回ります。中には宝が入っていることも。</p></div>
-          <div><img src="img/kabuto.svg" alt="コケの生えたかぶとの魔物"><h3>カブトゴケ</h3><p>戦場に残されたかぶとに、コケが宿った魔物。とても打たれ強い相手です。</p></div>
-        </div>
+        <h2>夜の側に立つ者</h2>
+        <article class="person">
+          <img src="img/valdo.svg" alt="黒い冠をかぶった銀髪のヴァルド">
+          <div>
+            <h3>ヴァルド</h3>
+            <p class="role">夜の王</p>
+            <p class="line">「朝のたびに、誰かが大切な人を忘れていくのだ。」</p>
+            <p>もとは七つの塔を束ねる「灯守の長」。灯が人の記憶を燃やしていると知り、すべての灯を消して永遠の夜を選びました。憎しみではなく、守るために世界を暗くした王です。</p>
+            <dl>
+              <div><dt>年齢</dt><dd>47歳</dd></div>
+              <div><dt>武器</dt><dd>影の大剣</dd></div>
+              <div><dt>かつての名</dt><dd>灯守の長ヴァルド</dd></div>
+              <div><dt>手放さない物</dt><dd>名前の消えた手紙</dd></div>
+            </dl>
+          </div>
+        </article>
+        <article class="person">
+          <img src="img/igna.svg" alt="赤い羽根飾りのかぶとをかぶったイグナ">
+          <div>
+            <h3>イグナ</h3>
+            <p class="role">影の騎士</p>
+            <p class="line">「私には、守りたかった記憶すら残っていない。」</p>
+            <p>夜の王に仕える無口な騎士。灯に記憶のほとんどを奪われ、剣の技だけが体に残りました。なぜかゴルドの古い号令にだけ、足を止めます。</p>
+            <dl>
+              <div><dt>年齢</dt><dd>不明</dd></div>
+              <div><dt>武器</dt><dd>黒い槍</dd></div>
+              <div><dt>得意</dt><dd>一騎打ち</dd></div>
+              <div><dt>苦手</dt><dd>子守歌</dd></div>
+            </dl>
+          </div>
+        </article>
+        <article class="person">
+          <img src="img/shion.svg" alt="ほほえむ白い仮面をつけたシオン">
+          <div>
+            <h3>シオン</h3>
+            <p class="role">仮面の語り部</p>
+            <p class="line">「あなたの思い出、すてきな物語にしてあげましょう。」</p>
+            <p>燃え残った記憶を集め、本に書き写している語り部。敵として現れますが、旅の助けになる言葉も残していきます。誰の味方なのかは、最後までわかりません。</p>
+            <dl>
+              <div><dt>年齢</dt><dd>不明</dd></div>
+              <div><dt>武器</dt><dd>白紙の本</dd></div>
+              <div><dt>得意</dt><dd>声まね、昔話</dd></div>
+              <div><dt>苦手</dt><dd>結末を聞かれること</dd></div>
+            </dl>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="pale">
+      <div class="inner">
+        <h2>人物のつながり</h2>
+        <table>
+          <tbody>
+            <tr><th>ゴルドとヴァルド</th><td>ともに塔を守ると誓った親友。同じ真実を知り、別の道を選びました。</td></tr>
+            <tr><th>ゴルドとイグナ</th><td>かつて同じ騎士団にいたようですが、イグナは覚えていません。</td></tr>
+            <tr><th>ミレとアルク</th><td>暗い道では、いつもアルクがランタンを持って前を歩きます。</td></tr>
+            <tr><th>ノエラとフィン</th><td>顔を合わせれば言い合いに。けれどフィンの帳面が、忘れ病の手がかりになります。</td></tr>
+            <tr><th>トトとシオン</th><td>トトの寝言を聞いた夜だけ、シオンは仮面の奥で黙り込みます。</td></tr>
+          </tbody>
+        </table>
       </div>
     </section>
   </main>
@@ -47,7 +188,9 @@
     <div class="inner">
       <a href="index.html">トップ</a>
       <a href="world.html">世界</a>
-      <a href="characters.html">仲間と魔物</a>
+      <a href="characters.html">登場人物</a>
+      <a href="monsters.html">魔物図鑑</a>
+      <a href="system.html">遊び方</a>
       <a href="battle.html">ミニバトル</a>
       <a href="spec.html">商品情報</a>
       <p>「ヨルガルド物語」は架空のゲームです。ホームページ制作の練習用サイトのため、実際の販売は行っていません。</p>

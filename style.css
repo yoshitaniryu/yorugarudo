@@ -85,6 +85,24 @@ nav a:hover, nav a[aria-current] { border-color: var(--coral); }
 .three p { margin: 4px 0 0; }
 .role { font-weight: bold; color: var(--blue); }
 
+/* ===== 登場人物 ===== */
+.person { display: grid; grid-template-columns: 260px 1fr; gap: 36px; padding: 36px 0; border-top: 1px solid var(--line); }
+.person > img { width: 100%; border-radius: 16px; }
+.person h3 { margin: 0; font-size: 30px; }
+.person p { margin: 4px 0 12px; }
+.person .line { font-size: 20px; font-weight: 900; }
+.person dl { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 24px; margin: 0; }
+.person dl div { display: flex; gap: 12px; }
+.person dt { flex: none; font-weight: bold; }
+.person dd { margin: 0; }
+.dark .person { border-color: #3b4d75; }
+.dark .role { color: var(--coral); }
+
+/* ===== 物語・地図 ===== */
+.story { max-width: 42em; font-size: 18px; }
+.map { width: 100%; margin-bottom: 32px; border-radius: 16px; }
+.scroll th { width: 20%; }
+
 /* ===== バトル ===== */
 .battle { max-width: 760px; margin: 0 auto; padding: 24px; border-radius: 16px; background: linear-gradient(#22355c, #14203a); color: #fff; }
 .battle h2 { margin: 0; font-size: 22px; text-align: center; }
@@ -122,6 +140,16 @@ footer p { margin: 16px 0 0; }
   .hero { min-height: 0; padding: 36px 20px 340px; background-size: auto 420px; background-position: 80% bottom; }
   .hero p { font-size: 18px; }
   .news div { display: block; }
+  .scroll thead { display: none; }
+  .scroll tr, .scroll th, .scroll td { display: block; width: auto; }
+  .scroll tr { padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .scroll th, .scroll td { padding: 2px 0; border: 0; }
+  .scroll th { font-size: 18px; }
+  .scroll td:nth-child(2)::before { content: "灯の名："; }
+  .scroll td:nth-child(3)::before { content: "燃やす記憶："; }
+  .person { grid-template-columns: 1fr; gap: 16px; }
+  .person > img { max-width: 220px; }
+  .person dl { grid-template-columns: 1fr; }
   .row { grid-template-columns: 1fr; gap: 16px; }
   .row:nth-child(even) img { order: 0; }
   .row h2, .row h3 { font-size: 24px; }
